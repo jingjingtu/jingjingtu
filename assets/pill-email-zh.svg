@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="32" viewBox="0 0 72 32" role="img" aria-label="Email">
+  <title>Email</title>
+  <style>
+    :root { --b: rgba(20,20,20,0.22); --bg: transparent; --fg: #1c1c1c; }
+    @media (prefers-color-scheme: dark) { :root { --b: rgba(240,240,238,0.24); --fg: #ecece9; } }
+    rect { fill: var(--bg); stroke: var(--b); stroke-width: 1; }
+    text { fill: var(--fg); font-family: -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue","Segoe UI",Arial,sans-serif; font-size: 12.6px; font-weight: 420; letter-spacing: 0.25px; }
+  </style>
+  <rect x="0.8" y="0.8" width="70.4" height="30.4" rx="15.2"/>
+  <text x="36.0" y="20.4" text-anchor="middle">Email</text>
+</svg>
