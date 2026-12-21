@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="460" height="72" viewBox="0 0 460 72" role="img" aria-label="Open portfolio website">
-  <title>Open portfolio website</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="72" viewBox="0 0 420 72" role="img" aria-label="Open EvalLens interactive demo">
+  <title>Open EvalLens interactive demo</title>
   <style>
     .tbg { fill: #181a1f; stroke: #2f3540; stroke-width: 1.2; }
-    .ttxt { fill: #e6e8ec; font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; font-size: 13px; }
+    .ttxt { fill: #e6e8ec; font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; font-size: 13.5px; }
     .tprompt { fill: #68c2a8; }
     .turl { fill: #e8c78a; }
     .tcur { animation: bk 1.4s ease-in-out infinite; }
     @keyframes bk { 0%,100% { opacity: 0.9; } 50% { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) { .tcur { animation: none; } }
   </style>
-  <rect class="tbg" x="1" y="1" width="458" height="70" rx="14"/>
+  <rect class="tbg" x="1" y="1" width="418" height="70" rx="14"/>
   <circle cx="24" cy="24" r="5" fill="#e06c75"/>
   <circle cx="42" cy="24" r="5" fill="#e5c07b"/>
   <circle cx="60" cy="24" r="5" fill="#68c2a8"/>
-  <text class="ttxt" x="24" y="50"><tspan class="tprompt">$</tspan> open <tspan class="turl">jingjingtu.github.io/shijingya-ux-portfolio</tspan></text>
-  <rect class="tcur tprompt" x="434" y="38" width="6.5" height="14" rx="1"/>
+  <text class="ttxt" x="24" y="50"><tspan class="tprompt">$</tspan> open <tspan class="turl">jingjingtu.github.io/evallens</tspan></text>
+  <rect class="tcur tprompt" x="380" y="38" width="6.5" height="14" rx="1"/>
 </svg>
