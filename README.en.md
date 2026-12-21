@@ -1,54 +1,68 @@
-<a href="https://jingjingtu.github.io/jingjing-ailab/"><img src="./assets/jingjing.webp" width="100%" alt="Jingjing Tu (师静雅) · AI Product Manager. Open my portfolio"></a>
+<p align="right"><a href="./README.md">简体中文</a> · <strong>English</strong></p>
+
+<a href="https://jingjingtu.github.io/evallens/">
+  <img src="./assets/hero-banner-en.jpg" width="100%" alt="Jingjing's Workbench: sunlit minimalist desk with wireframe monitor, sketchbook, matcha cup and a tiny white ceramic bunny.">
+</a>
 
 <p align="center">
-  <a href="https://jingjingtu.github.io/jingjing-ailab/"><strong>Portfolio ↗</strong></a> · <a href="#wechat">WeChat</a> · <a href="mailto:janice.sjy@qq.com">Email</a> · <a href="./README.md">简体中文</a>
+<a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/identity-en.svg" alt="Jingjing Tu (Shijingya) — AI Product Manager"></a><br><a href="https://jingjingtu.github.io/evallens/"><img align="top" width="100%" src="./assets/featured-en.svg" alt="EvalLens — AI evaluation workbench interactive demo"></a><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/sec-projects-en.svg" alt="Selected Projects"></a><br><a href="https://github.com/jingjingtu/still-product-studio"><img align="top" width="100%" src="./assets/proj-still-en.svg" alt="STILL Product Studio"></a><br><a href="https://jingjingtu.github.io/fresh-fridge-3d/"><img align="top" width="100%" src="./assets/proj-fridge-en.svg" alt="Fresh Knows 3D"></a><br><a href="https://jingjingtu.github.io/ai-fables/"><img align="top" width="100%" src="./assets/proj-fables-en.svg" alt="OneFable"></a><br><a href="https://jingjingtu.github.io/fridge-ai-research/"><img align="top" width="100%" src="./assets/proj-research-en.svg" alt="AI Fridge Research"></a><br><a href="https://jingjingtu.github.io/xuanji-ge/"><img align="top" width="100%" src="./assets/proj-xuanji-en.svg" alt="Xuanji Ge"></a><br><a href="https://github.com/jingjingtu/ai-biweekly-report-skill"><img align="top" width="100%" src="./assets/proj-skill-en.svg" alt="AI Biweekly Report Skill"></a><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/capabilities-en.svg" alt="AI PM Capability Map"></a><br><img align="top" width="100%" src="./assets/footer-en.svg" alt="Jingjing Tu — 2026">
 </p>
 
-I'm **Jingjing Tu (师静雅)**, an AI product manager with a background in enterprise software and consumer products. I build agent workflows and design evaluations to decide when an AI product is ready to ship.
-
-## Selected work
+<br>
 
 <p align="center">
-  <a href="https://jingjingtu.github.io/evallens/"><img src="./assets/work-evallens.webp" width="32%" alt="Try EvalLens"></a>
-  <a href="https://github.com/jingjingtu/still-product-studio"><img src="./assets/work-still.webp" width="32%" alt="Explore the STILL source code"></a>
-  <a href="https://jingjingtu.github.io/fresh-fridge-3d/"><img src="./assets/work-fridge.webp" width="32%" alt="Try Fresh Knows 3D"></a>
+  <a href="https://jingjingtu.github.io/evallens/">
+    <img src="./assets/portfolio-launch.svg" width="420" alt="Open EvalLens interactive demo">
+  </a>
 </p>
 
-**EvalLens**　[Demo](https://jingjingtu.github.io/evallens/) · [Code](https://github.com/jingjingtu/evallens)<br>
-Is an AI office assistant ready to launch? Turn requirements into test cases, review sample answers and make a release decision using simulated data.
-
-**STILL**　[Code](https://github.com/jingjingtu/still-product-studio)<br>
-Upload a product photo and describe the shot you want. Follow each step of the image workflow and resume an interrupted job.
-
-**Fresh Knows 3D**　[Demo](https://jingjingtu.github.io/fresh-fridge-3d/) · [Code](https://github.com/jingjingtu/fresh-fridge-3d)<br>
-Scan a receipt or use your voice to log groceries. Open a virtual fridge to see what to eat first.
-
-## WeChat
-
-<img align="right" width="112" src="./assets/wechat.png" alt="Scan to follow 静静兔 AILab on WeChat">
-
-**静静兔 AILab**<br>
-Scan to follow on WeChat.
-
-[Article 01 ↗](https://mp.weixin.qq.com/s/J6F2cQLO-w9QatHnz3yqFg)<br>
-[Article 02 ↗](https://mp.weixin.qq.com/s/5TkSi4nlVU7U5kUh6uTc4A)<br>
-[Article 03 ↗](https://mp.weixin.qq.com/s/1W5gMQXO0t_SK6zzzUDwRg)<br>
-[Article 04 ↗](https://mp.weixin.qq.com/s/Sy3KoW8l3dlpAKUYIlU9xQ)
-
-## More projects
-
-**AI fridge study**　[Report](https://jingjingtu.github.io/fridge-ai-research/) · [Code](https://github.com/jingjingtu/fridge-ai-research)<br>
-A comparison of inventory sync across smart fridges, informed by user feedback on X and Xiaohongshu.
-
-**OneFable**　[Read](https://jingjingtu.github.io/ai-fables/) · [Code](https://github.com/jingjingtu/ai-fables)<br>
-A daily fable about an AI concept. Guess the answer before discovering what each character represents.
-
-**Biweekly Report Skill**　[Code](https://github.com/jingjingtu/ai-biweekly-report-skill)<br>
-Turn project plans, delivery records and risks into review slides that link progress to evidence.
-
-**Xuanji Ge**　[Demo](https://jingjingtu.github.io/xuanji-ge/) · [Code](https://github.com/jingjingtu/xuanji-ge)<br>
-A virtual gallery that explores traditional divination through interactive charts, cards and 3D fortune sticks.
+<p align="center">
+  <a href="https://jingjingtu.github.io/evallens/"><img src="./assets/pill-evallens-en.svg" height="32" alt="EvalLens Demo"></a>
+  &nbsp;
+  <a href="https://www.xiaohongshu.com/user/profile/5a2f4e544eacab266541e219"><img src="./assets/pill-xhs-en.svg" height="32" alt="Xiaohongshu"></a>
+  &nbsp;
+  <a href="https://www.douyin.com/user/MS4wLjABAAAAKDZwoLqj-v9rdU1U-NyzV5kBXTeiQWGo--y9o-PZ1Og"><img src="./assets/pill-douyin-en.svg" height="32" alt="Douyin"></a>
+  &nbsp;
+  <a href="mailto:janice.sjy@qq.com"><img src="./assets/pill-email-en.svg" height="32" alt="Email"></a>
+</p>
 
 ---
 
-[Xiaohongshu](https://www.xiaohongshu.com/user/profile/5a2f4e544eacab266541e219) · [Douyin](https://www.douyin.com/user/MS4wLjABAAAAKDZwoLqj-v9rdU1U-NyzV5kBXTeiQWGo--y9o-PZ1Og) · [janice.sjy@qq.com](mailto:janice.sjy@qq.com)
+### About
+
+Hi, I'm **Jingjing Tu (师静雅 / 静静兔)**, an **AI Product Manager**.
+
+With deep experience across complex enterprise systems and consumer products, I combine systems thinking, product craft, and hands-on AI engineering to build **AI products, Agent workflows, evaluation systems, and automated Skills**.
+
+> Turning ambiguous ideas into usable, evaluable, shippable AI products.
+
+---
+
+### Selected Work
+
+| Capability | Project | Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **Eval & Quality** | **EvalLens** | End-to-end eval workbench demo: PRD breakdown, test sets, simulated runs, review & launch gate | [Live Demo](https://jingjingtu.github.io/evallens/) · [Repo](https://github.com/jingjingtu/evallens) |
+| **Agent & Multimodal** | **STILL Product Studio** | Dify Chatflow product-image Agent with browser compression, real node streaming & task recovery | [Repo](https://github.com/jingjingtu/still-product-studio) |
+| **0→1 Product Craft** | **Fresh Knows 3D** | Retro 3D fridge product demo with Blender + Three.js + GSAP, on-device receipt OCR & expiry alerts | [Live Demo](https://jingjingtu.github.io/fresh-fridge-3d/) · [Repo](https://github.com/jingjingtu/fresh-fridge-3d) |
+| **Research & Insight** | **AI Fridge Research** | Hardware feasibility study, hybrid sync architecture & sentiment analysis across X (120 posts) and Xiaohongshu | [Report](https://jingjingtu.github.io/fridge-ai-research/) · [Repo](https://github.com/jingjingtu/fridge-ai-research) |
+| **Content Automation** | **OneFable** | Daily bite-sized AI concept fables with PM interview takeaways, auto-published via Codex & launchd | [Live Demo](https://jingjingtu.github.io/ai-fables/) · [Repo](https://github.com/jingjingtu/ai-fables) |
+| **Skills & Tooling** | **AI Biweekly Report Skill** | Turns structured project evidence into verifiable `1920×1080` review decks and structured frames | [Repo](https://github.com/jingjingtu/ai-biweekly-report-skill) |
+| **Interactive Product** | **Xuanji Ge** | Cultural interactive digital gallery with Bazi chart, tarot flip & 3D fortune sticks (Three.js + GSAP) | [Live Demo](https://jingjingtu.github.io/xuanji-ge/) · [Repo](https://github.com/jingjingtu/xuanji-ge) |
+
+---
+
+### WeChat Articles
+
+- [Article 01](https://mp.weixin.qq.com/s/J6F2cQLO-w9QatHnz3yqFg)
+- [Article 02](https://mp.weixin.qq.com/s/5TkSi4nlVU7U5kUh6uTc4A)
+- [Article 03](https://mp.weixin.qq.com/s/1W5gMQXO0t_SK6zzzUDwRg)
+- [Article 04](https://mp.weixin.qq.com/s/Sy3KoW8l3dlpAKUYIlU9xQ)
+
+---
+
+### Connect
+
+- **Xiaohongshu**: [静静兔](https://www.xiaohongshu.com/user/profile/5a2f4e544eacab266541e219) (AI product experiments, Agent workflows & build logs)
+- **Douyin**: [静静兔](https://www.douyin.com/user/MS4wLjABAAAAKDZwoLqj-v9rdU1U-NyzV5kBXTeiQWGo--y9o-PZ1Og)
+- **Email**: [janice.sjy@qq.com](mailto:janice.sjy@qq.com)
