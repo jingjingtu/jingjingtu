@@ -21,7 +21,7 @@
   &nbsp;
   <a href="https://jingjingtu.github.io/shijingya-ux-resume/"><img src="./assets/pill-resume-zh.svg" height="32" alt="网页版简历"></a>
   &nbsp;
-  <a href="https://www.xiaohongshu.com/search_result?keyword=%E8%AE%BE%E8%AE%A1%E5%B8%88%E9%9D%99%E9%9D%99%E5%85%94"><img src="./assets/pill-xhs-zh.svg" height="32" alt="小红书 @设计师静静兔"></a>
+  <a href="https://www.xiaohongshu.com/user/profile/5a2f4e544eacab266541e219"><img src="./assets/pill-xhs-zh.svg" height="32" alt="小红书 @设计师静静兔"></a>
   &nbsp;
   <a href="mailto:janice.sjy@qq.com"><img src="./assets/pill-email-zh.svg" height="32" alt="Email"></a>
 </p>
@@ -56,5 +56,6 @@
 
 - **在线作品集**：[jingjingtu.github.io/shijingya-ux-portfolio](https://jingjingtu.github.io/shijingya-ux-portfolio/)
 - **网页版简历**：[jingjingtu.github.io/shijingya-ux-resume](https://jingjingtu.github.io/shijingya-ux-resume/)
-- **小红书**：搜索 `@设计师静静兔`（持续记录 AI 产品实践、设计方法与个人项目复盘）
+- **小红书**：[@设计师静静兔](https://www.xiaohongshu.com/user/profile/5a2f4e544eacab266541e219)（持续记录 AI 产品实践、设计方法与个人项目复盘）
+- **抖音**：[静静兔](https://www.douyin.com/user/MS4wLjABAAAAKDZwoLqj-v9rdU1U-NyzV5kBXTeiQWGo--y9o-PZ1Og)
 - **邮箱**：[janice.sjy@qq.com](mailto:janice.sjy@qq.com)

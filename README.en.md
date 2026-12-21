@@ -21,7 +21,7 @@
   &nbsp;
   <a href="https://jingjingtu.github.io/shijingya-ux-resume/"><img src="./assets/pill-resume-en.svg" height="32" alt="Resume"></a>
   &nbsp;
-  <a href="https://www.xiaohongshu.com/search_result?keyword=%E8%AE%BE%E8%AE%A1%E5%B8%88%E9%9D%99%E9%9D%99%E5%85%94"><img src="./assets/pill-xhs-en.svg" height="32" alt="Xiaohongshu @设计师静静兔"></a>
+  <a href="https://www.xiaohongshu.com/user/profile/5a2f4e544eacab266541e219"><img src="./assets/pill-xhs-en.svg" height="32" alt="Xiaohongshu @设计师静静兔"></a>
   &nbsp;
   <a href="mailto:janice.sjy@qq.com"><img src="./assets/pill-email-en.svg" height="32" alt="Email"></a>
 </p>
@@ -56,5 +56,6 @@ I bring **10 years of multi-platform product design experience** (Design Expert 
 
 - **Portfolio**: [jingjingtu.github.io/shijingya-ux-portfolio](https://jingjingtu.github.io/shijingya-ux-portfolio/)
 - **Web Resume**: [jingjingtu.github.io/shijingya-ux-resume](https://jingjingtu.github.io/shijingya-ux-resume/)
-- **Xiaohongshu**: `@设计师静静兔` (AI product experiments, design craft & build logs)
+- **Xiaohongshu**: [@设计师静静兔](https://www.xiaohongshu.com/user/profile/5a2f4e544eacab266541e219) (AI product experiments, design craft & build logs)
+- **Douyin**: [静静兔](https://www.douyin.com/user/MS4wLjABAAAAKDZwoLqj-v9rdU1U-NyzV5kBXTeiQWGo--y9o-PZ1Og)
 - **Email**: [janice.sjy@qq.com](mailto:janice.sjy@qq.com)
