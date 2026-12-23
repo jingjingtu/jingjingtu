@@ -9,7 +9,7 @@
 </a>
 
 <p align="center">
-<a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/identity-zh.svg" alt="师静雅 · 静静兔 — AI 产品经理 · 专注 AI 评测、Agent 工作流与 0→1 产品落地"></a><br><a href="https://jingjingtu.github.io/evallens/"><img align="top" width="100%" src="./assets/featured-zh.svg" alt="EvalLens — AI 评测设计与质量管理交互演示"></a><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/sec-projects-zh.svg" alt="精选项目"></a><br><a href="https://github.com/jingjingtu/agent-workshop"><img align="top" width="100%" src="./assets/proj-workshop-zh.svg" alt="Agent 工坊 — 从需求推导 Agent 方案，也能从代码反查遗漏的需求"></a><br><a href="https://github.com/jingjingtu/Pinchy"><img align="top" width="100%" src="./assets/proj-pinchy-zh.svg" alt="Pinchy 小钳 — 手机扫码遥控 Mac · 触控板、键盘、演示翻页与双向传文件"></a><br><a href="https://github.com/jingjingtu/ai-product-playbook"><img align="top" width="100%" src="./assets/proj-playbook-zh.svg" alt="AI Product Playbook — AI 产品实践手册 · 从用户任务写到评测用例和验收标准"></a><br><a href="https://github.com/jingjingtu/still-product-studio"><img align="top" width="100%" src="./assets/proj-still-zh.svg" alt="STILL 商品影像工作室"></a><br><a href="https://jingjingtu.github.io/fresh-fridge-3d/"><img align="top" width="100%" src="./assets/proj-fridge-zh.svg" alt="鲜有数 · Fresh Knows 3D"></a><br><a href="https://jingjingtu.github.io/ai-fables/"><img align="top" width="100%" src="./assets/proj-fables-zh.svg" alt="一则 · OneFable"></a><br><a href="https://jingjingtu.github.io/fridge-ai-research/"><img align="top" width="100%" src="./assets/proj-research-zh.svg" alt="AI 冰箱竞品与舆情调研"></a><br><a href="https://jingjingtu.github.io/xuanji-ge/"><img align="top" width="100%" src="./assets/proj-xuanji-zh.svg" alt="玄机阁 · Xuanji Ge"></a><br><img align="top" width="100%" src="./assets/proj-skill-zh.svg" alt="AI 双周会汇报 Skill"><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/capabilities-zh.svg" alt="AI 产品经理能力地图"></a><br><img align="top" width="100%" src="./assets/footer-zh.svg" alt="师静雅 · 静静兔 — 2026">
+<a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/identity-zh.svg" alt="师静雅 · 静静兔 — AI 产品经理 · 专注 AI 评测、Agent 工作流与 0→1 产品落地"></a><br><a href="https://jingjingtu.github.io/evallens/"><img align="top" width="100%" src="./assets/featured-zh.svg" alt="EvalLens — AI 评测设计与质量管理交互演示"></a><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/sec-projects-zh.svg" alt="精选项目"></a><br><a href="https://github.com/jingjingtu/agent-review-desk"><img align="top" width="100%" src="./assets/proj-workshop-zh.svg" alt="Agent 评审台 — 从需求推导 Agent 方案，也能从代码反查遗漏的需求"></a><br><a href="https://github.com/jingjingtu/Pinchy"><img align="top" width="100%" src="./assets/proj-pinchy-zh.svg" alt="Pinchy 小钳 — 手机扫码遥控 Mac · 触控板、键盘、演示翻页与双向传文件"></a><br><a href="https://github.com/jingjingtu/ai-product-playbook"><img align="top" width="100%" src="./assets/proj-playbook-zh.svg" alt="AI Product Playbook — AI 产品实践手册 · 从用户任务写到评测用例和验收标准"></a><br><a href="https://github.com/jingjingtu/still-product-studio"><img align="top" width="100%" src="./assets/proj-still-zh.svg" alt="STILL 商品影像工作室"></a><br><a href="https://jingjingtu.github.io/fresh-fridge-3d/"><img align="top" width="100%" src="./assets/proj-fridge-zh.svg" alt="鲜有数 · Fresh Knows 3D"></a><br><a href="https://jingjingtu.github.io/ai-fables/"><img align="top" width="100%" src="./assets/proj-fables-zh.svg" alt="一则 · OneFable"></a><br><a href="https://jingjingtu.github.io/fridge-ai-research/"><img align="top" width="100%" src="./assets/proj-research-zh.svg" alt="AI 冰箱竞品与舆情调研"></a><br><a href="https://jingjingtu.github.io/xuanji-ge/"><img align="top" width="100%" src="./assets/proj-xuanji-zh.svg" alt="玄机阁 · Xuanji Ge"></a><br><img align="top" width="100%" src="./assets/proj-skill-zh.svg" alt="AI 双周会汇报 Skill"><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/capabilities-zh.svg" alt="AI 产品经理能力地图"></a><br><img align="top" width="100%" src="./assets/footer-zh.svg" alt="师静雅 · 静静兔 — 2026">
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 
 做交互设计时，我常观察用户在哪一步停了下来。今天评测 AI，我关心的也是下一步。**用户拿到这个回答，能继续把事情做完吗？**
 
-在 [Agent 工坊](https://github.com/jingjingtu/agent-workshop/tree/main/evals) 里，我拿“每天”做了一组对照实验。“每天收到几百张工单”说的是业务量，“每天早上八点处理积压工单”才需要定时任务。只靠关键词选技术方案，很容易把前一句也当成调度需求。
+在 [Agent 评审台](https://github.com/jingjingtu/agent-review-desk/tree/main/evals) 里，我把“每天收到工单”和“每天定时处理工单”分开评审。用 48 条合成需求回放，旧规则把 32 条非必选需求中的 24 条判成必选。调整后的离线规则在这组回归样本上没有再误选。
 
 我也喜欢从生活里找产品灵感。冰箱里忘了吃的菜，变成了「鲜有数」。学 AI 时碰到的抽象概念，变成了「一则」里的小故事。
 
@@ -42,7 +42,7 @@
 
 **产品实践与研究**
 
-- [“每天有工单”需要定时任务吗？](https://github.com/jingjingtu/agent-workshop#产品决策记录--每天有工单需要定时任务吗)
+- [“每天有工单”需要定时任务吗？](https://github.com/jingjingtu/agent-review-desk#产品决策记录--每天有工单需要定时任务吗)
 - [我怎么把设计判断写进 PRD](https://github.com/jingjingtu/ai-product-playbook#我怎么把设计判断写进-prd)
 - [验收表里只写“待人工评审”，流程会继续吗？](https://github.com/jingjingtu/ai-product-playbook#一次实际验证验收表里只写待人工评审流程会继续吗)
 - [AI 冰箱能“看到”食材吗？我们的 App 该怎么接？](https://jingjingtu.github.io/fridge-ai-research/)
@@ -78,7 +78,7 @@
 
 | 能力维度 | 项目 | 说明 | 入口 |
 | :--- | :--- | :--- | :--- |
-| **Agent&nbsp;设&#8288;计** | **[Agent 工坊](https://github.com/jingjingtu/agent-workshop)** | 从产品需求推导技术方案，列出待确认的问题和验收方法，也能对照现有代码检查需求遗漏。 | [项目](https://github.com/jingjingtu/agent-workshop)<br>[评测](https://github.com/jingjingtu/agent-workshop/tree/main/evals) |
+| **Agent&nbsp;设&#8288;计** | **[Agent 评审台](https://github.com/jingjingtu/agent-review-desk)** | 从产品需求推导技术方案，列出待确认的问题和验收方法，也能对照现有代码检查需求遗漏。 | [项目](https://github.com/jingjingtu/agent-review-desk)<br>[评测](https://github.com/jingjingtu/agent-review-desk/tree/main/evals) |
 | **跨端工具** | **[Pinchy 小钳](https://github.com/jingjingtu/Pinchy/releases/latest)** | 在同一 Wi-Fi 下用手机扫码连接 Mac，控制光标、输入文字、翻页演示，或在两台设备间传文件。 | [发&#8288;布&#8288;页](https://github.com/jingjingtu/Pinchy/releases/latest)<br>[源码](https://github.com/jingjingtu/Pinchy) |
 | **产品方法** | **[AI&nbsp;Product&nbsp;Playbook](https://github.com/jingjingtu/ai-product-playbook)** | 以 AI 界面评审为例，把用户任务写成 PRD、可复查的样例和上线验收标准，附本地回归测试。 | [手册](https://github.com/jingjingtu/ai-product-playbook) |
 | **评测体系** | **[EvalLens](https://jingjingtu.github.io/evallens/)** | 以虚构办公助手为例，从 PRD 拆解到评测集设计、模拟执行、答卷复核和上线评审。 | [体验](https://jingjingtu.github.io/evallens/)<br>[源码](https://github.com/jingjingtu/evallens) |
