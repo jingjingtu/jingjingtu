@@ -1,19 +1,15 @@
-<p align="right"><strong>简体中文</strong> · <a href="./README.en.md">English</a></p>
+<p align="right"><a href="#代表项目与在线入口">项目</a> · <a href="#写作">写作</a> · <a href="#交流与联系">联系</a>　/　<strong>简体中文</strong> · <a href="./README.en.md">English</a></p>
 
 <a href="https://jingjingtu.github.io/jingjing-ailab/">
-  <img src="./assets/hero-banner-zh.jpg" width="100%" alt="静静兔 AILab · 把复杂的 AI 讲清楚，把有趣的想法做成产品。">
+  <img src="./assets/hero-motion-zh.svg" width="100%" alt="静静兔 AILab · 把复杂的 AI 讲清楚，把有趣的想法做成产品。">
+</a>
+
+<a href="https://jingjingtu.github.io/jingjing-ailab/">
+  <img width="100%" src="./assets/open-lab-zh.svg" alt="打开静静兔 AILab 个人网站">
 </a>
 
 <p align="center">
 <a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/identity-zh.svg" alt="师静雅 · 静静兔 — AI 产品经理 · 专注 AI 评测、Agent 工作流与 0→1 产品落地"></a><br><a href="https://jingjingtu.github.io/evallens/"><img align="top" width="100%" src="./assets/featured-zh.svg" alt="EvalLens — AI 评测设计与质量管理交互演示"></a><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/sec-projects-zh.svg" alt="精选项目"></a><br><a href="https://github.com/jingjingtu/agent-workshop"><img align="top" width="100%" src="./assets/proj-workshop-zh.svg" alt="Agent 工坊 — 从需求推导 Agent 方案，也能从代码反查遗漏的需求"></a><br><a href="https://github.com/jingjingtu/Pinchy"><img align="top" width="100%" src="./assets/proj-pinchy-zh.svg" alt="Pinchy 小钳 — 手机扫码遥控 Mac · 触控板、键盘、演示翻页与双向传文件"></a><br><a href="https://github.com/jingjingtu/ai-product-playbook"><img align="top" width="100%" src="./assets/proj-playbook-zh.svg" alt="AI Product Playbook — AI 产品实践手册 · 从用户任务写到评测用例和验收标准"></a><br><a href="https://github.com/jingjingtu/still-product-studio"><img align="top" width="100%" src="./assets/proj-still-zh.svg" alt="STILL 商品影像工作室"></a><br><a href="https://jingjingtu.github.io/fresh-fridge-3d/"><img align="top" width="100%" src="./assets/proj-fridge-zh.svg" alt="鲜有数 · Fresh Knows 3D"></a><br><a href="https://jingjingtu.github.io/ai-fables/"><img align="top" width="100%" src="./assets/proj-fables-zh.svg" alt="一则 · OneFable"></a><br><a href="https://jingjingtu.github.io/fridge-ai-research/"><img align="top" width="100%" src="./assets/proj-research-zh.svg" alt="AI 冰箱竞品与舆情调研"></a><br><a href="https://jingjingtu.github.io/xuanji-ge/"><img align="top" width="100%" src="./assets/proj-xuanji-zh.svg" alt="玄机阁 · Xuanji Ge"></a><br><img align="top" width="100%" src="./assets/proj-skill-zh.svg" alt="AI 双周会汇报 Skill"><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/capabilities-zh.svg" alt="AI 产品经理能力地图"></a><br><img align="top" width="100%" src="./assets/footer-zh.svg" alt="师静雅 · 静静兔 — 2026">
-</p>
-
-<br>
-
-<p align="center">
-  <a href="https://jingjingtu.github.io/evallens/">
-    <img src="./assets/portfolio-launch.svg" width="420" alt="打开 EvalLens 在线交互演示">
-  </a>
 </p>
 
 <p align="center">
@@ -40,6 +36,42 @@
 
 ---
 
+### 写作
+
+<img align="right" width="78" src="./assets/notebook.svg" alt="">
+
+**产品实践与研究**
+
+- [“每天有工单”需要定时任务吗？](https://github.com/jingjingtu/agent-workshop#产品决策记录--每天有工单需要定时任务吗)
+- [我怎么把设计判断写进 PRD](https://github.com/jingjingtu/ai-product-playbook#我怎么把设计判断写进-prd)
+- [验收表里只写“待人工评审”，流程会继续吗？](https://github.com/jingjingtu/ai-product-playbook#一次实际验证验收表里只写待人工评审流程会继续吗)
+- [AI 冰箱能“看到”食材吗？我们的 App 该怎么接？](https://jingjingtu.github.io/fridge-ai-research/)
+
+**一则 · 用故事读懂 AI**
+
+- [三匹老马](https://jingjingtu.github.io/ai-fables/#/story/008)　模型路由
+- [河灯上的半句诗](https://jingjingtu.github.io/ai-fables/#/story/007)　采样温度
+- [两位棋手的草稿纸](https://jingjingtu.github.io/ai-fables/#/story/006)　思维链
+
+<details>
+<summary>再读五则故事</summary>
+
+- [带着工具箱的厨师](https://jingjingtu.github.io/ai-fables/#/story/005)　工具调用
+- [门童的评分本](https://jingjingtu.github.io/ai-fables/#/story/004)　人类反馈强化学习
+- [宴席上的耳朵](https://jingjingtu.github.io/ai-fables/#/story/003)　注意力机制
+- [考场里的那本书](https://jingjingtu.github.io/ai-fables/#/story/002)　检索增强生成
+- [老裁缝的碎布头](https://jingjingtu.github.io/ai-fables/#/story/001)　知识蒸馏
+
+</details>
+
+[浏览完整知识图鉴 →](https://jingjingtu.github.io/ai-fables/#/library)
+
+#### 微信公众号文章
+
+[原文 01](https://mp.weixin.qq.com/s/J6F2cQLO-w9QatHnz3yqFg) · [原文 02](https://mp.weixin.qq.com/s/5TkSi4nlVU7U5kUh6uTc4A) · [原文 03](https://mp.weixin.qq.com/s/1W5gMQXO0t_SK6zzzUDwRg) · [原文 04](https://mp.weixin.qq.com/s/Sy3KoW8l3dlpAKUYIlU9xQ)
+
+---
+
 ### 代表项目与在线入口
 
 静静兔 AILab　[3D 作品集](https://jingjingtu.github.io/jingjing-ailab/) · [手绘版](https://jingjingtu.github.io/jingjing-ailab-paper/)
@@ -56,15 +88,6 @@
 | **内容自动化** | **[一则 · OneFable](https://jingjingtu.github.io/ai-fables/)** | 用寓言解释 AI 概念，读完故事再揭晓技术原理，支持打卡与收藏。通过 GitHub&nbsp;Actions&nbsp;定&#8288;时&#8288;发&#8288;布。 | [体验](https://jingjingtu.github.io/ai-fables/)<br>[源码](https://github.com/jingjingtu/ai-fables) |
 | **效率工具** | **AI 双周会汇报 Skill** | 将项目计划、交付记录和风险整理成 1920 × 1080 汇报页与 Figma 画板。 | 未公开 |
 | **交互体验** | **[玄机阁 · Xuanji Ge](https://jingjingtu.github.io/xuanji-ge/)** | 融合命盘、塔罗与 3D 签筒（Three.js + GSAP）的传统文化数字展馆。 | [体验](https://jingjingtu.github.io/xuanji-ge/)<br>[源码](https://github.com/jingjingtu/xuanji-ge) |
-
----
-
-### 微信公众号文章
-
-- [文章 01](https://mp.weixin.qq.com/s/J6F2cQLO-w9QatHnz3yqFg)
-- [文章 02](https://mp.weixin.qq.com/s/5TkSi4nlVU7U5kUh6uTc4A)
-- [文章 03](https://mp.weixin.qq.com/s/1W5gMQXO0t_SK6zzzUDwRg)
-- [文章 04](https://mp.weixin.qq.com/s/Sy3KoW8l3dlpAKUYIlU9xQ)
 
 ---
 

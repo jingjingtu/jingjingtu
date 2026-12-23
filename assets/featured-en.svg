@@ -70,7 +70,11 @@ text {
 @keyframes eq4 { 0%,100%{transform:scaleY(0.8)} 45%{transform:scaleY(1)} 80%{transform:scaleY(0.58)} }
 @media (prefers-reduced-motion: reduce) {
   .cursor, .pulse, .bar1, .bar2, .bar3, .bar4 { animation: none; }
-}</style>
+}
+  .scan{opacity:0;animation:check 5s ease-in-out infinite}
+  @keyframes check{0%,14%,68%,100%{transform:translateY(0);opacity:0}18%{opacity:1}41%{transform:translateY(14px);opacity:1}62%{opacity:.9}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
   <g>
     <rect class="bg" x="0" y="0" width="1080" height="1120"/>
     <rect x="0" y="0" width="1080" height="1120" fill="url(#d_featured)"/>
@@ -85,6 +89,7 @@ text {
         <circle cx="17" cy="17" r="7.5"/>
         <path d="M22.5 22.5L28 28"/>
         <circle cx="17" cy="17" r="2.2" class="accent" stroke="none"/>
+        <path class="scan" d="M4 11H31" stroke-width="2.4" stroke-linecap="round" stroke="var(--accent)"/>
       </g>
     
       <text class="mono accent" x="176" y="210" font-size="10.2" letter-spacing="1.1" font-weight="500">FLAGSHIP · AI EVALUATION WORKBENCH DEMO</text>

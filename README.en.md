@@ -1,19 +1,15 @@
-<p align="right"><a href="./README.md">简体中文</a> · <strong>English</strong></p>
+<p align="right"><a href="#selected-work">Projects</a> · <a href="#writing">Writing</a> · <a href="#connect">Contact</a>　/　<a href="./README.md">简体中文</a> · <strong>English</strong></p>
 
 <a href="https://jingjingtu.github.io/jingjing-ailab/">
-  <img src="./assets/hero-banner-en.jpg" width="100%" alt="Jingjing AILab · I explain AI through stories and turn ideas into working products.">
+  <img src="./assets/hero-motion-en.svg" width="100%" alt="Jingjing AILab · I explain AI through stories and turn ideas into working products.">
+</a>
+
+<a href="https://jingjingtu.github.io/jingjing-ailab/">
+  <img width="100%" src="./assets/open-lab-en.svg" alt="Open the Jingjing AILab portfolio">
 </a>
 
 <p align="center">
 <a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/identity-en.svg" alt="Jingjing Tu (Shijingya) — AI Product Manager"></a><br><a href="https://jingjingtu.github.io/evallens/"><img align="top" width="100%" src="./assets/featured-en.svg" alt="EvalLens — AI evaluation workbench interactive demo"></a><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/sec-projects-en.svg" alt="Selected Projects"></a><br><a href="https://github.com/jingjingtu/agent-workshop"><img align="top" width="100%" src="./assets/proj-workshop-en.svg" alt="Agent Workshop — Design agents from a brief and check code against requirements"></a><br><a href="https://github.com/jingjingtu/Pinchy"><img align="top" width="100%" src="./assets/proj-pinchy-en.svg" alt="Pinchy — Use a phone as a Mac trackpad, keyboard and slide remote"></a><br><a href="https://github.com/jingjingtu/ai-product-playbook"><img align="top" width="100%" src="./assets/proj-playbook-en.svg" alt="AI Product Playbook — A field guide to AI requirements, test cases and release criteria"></a><br><a href="https://github.com/jingjingtu/still-product-studio"><img align="top" width="100%" src="./assets/proj-still-en.svg" alt="STILL Product Studio"></a><br><a href="https://jingjingtu.github.io/fresh-fridge-3d/"><img align="top" width="100%" src="./assets/proj-fridge-en.svg" alt="Fresh Knows 3D"></a><br><a href="https://jingjingtu.github.io/ai-fables/"><img align="top" width="100%" src="./assets/proj-fables-en.svg" alt="OneFable"></a><br><a href="https://jingjingtu.github.io/fridge-ai-research/"><img align="top" width="100%" src="./assets/proj-research-en.svg" alt="AI Fridge Research"></a><br><a href="https://jingjingtu.github.io/xuanji-ge/"><img align="top" width="100%" src="./assets/proj-xuanji-en.svg" alt="Xuanji Ge"></a><br><img align="top" width="100%" src="./assets/proj-skill-en.svg" alt="AI Biweekly Report Skill"><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/capabilities-en.svg" alt="AI PM Capability Map"></a><br><img align="top" width="100%" src="./assets/footer-en.svg" alt="Jingjing Tu — 2026">
-</p>
-
-<br>
-
-<p align="center">
-  <a href="https://jingjingtu.github.io/evallens/">
-    <img src="./assets/portfolio-launch.svg" width="420" alt="Open EvalLens interactive demo">
-  </a>
 </p>
 
 <p align="center">
@@ -40,6 +36,42 @@ Outside work, I explain AI through stories in OneFable and build everyday tools 
 
 ---
 
+### Writing
+
+<img align="right" width="78" src="./assets/notebook.svg" alt="">
+
+**Product notes and research · in Chinese**
+
+- [Does “daily tickets” call for a scheduler?](https://github.com/jingjingtu/agent-workshop#产品决策记录--每天有工单需要定时任务吗)
+- [How I turn design decisions into product requirements](https://github.com/jingjingtu/ai-product-playbook#我怎么把设计判断写进-prd)
+- [What happens if a review form only says “pending human review”?](https://github.com/jingjingtu/ai-product-playbook#一次实际验证验收表里只写待人工评审流程会继续吗)
+- [Can a smart fridge see groceries, and can an app use that data?](https://jingjingtu.github.io/fridge-ai-research/)
+
+**OneFable · AI concepts in short stories**
+
+- [三匹老马](https://jingjingtu.github.io/ai-fables/#/story/008)　Model routing
+- [河灯上的半句诗](https://jingjingtu.github.io/ai-fables/#/story/007)　Sampling temperature
+- [两位棋手的草稿纸](https://jingjingtu.github.io/ai-fables/#/story/006)　Chain of thought
+
+<details>
+<summary>Five more stories</summary>
+
+- [带着工具箱的厨师](https://jingjingtu.github.io/ai-fables/#/story/005)　Tool use
+- [门童的评分本](https://jingjingtu.github.io/ai-fables/#/story/004)　RLHF
+- [宴席上的耳朵](https://jingjingtu.github.io/ai-fables/#/story/003)　Attention
+- [考场里的那本书](https://jingjingtu.github.io/ai-fables/#/story/002)　Retrieval-augmented generation
+- [老裁缝的碎布头](https://jingjingtu.github.io/ai-fables/#/story/001)　Knowledge distillation
+
+</details>
+
+[Browse the full library →](https://jingjingtu.github.io/ai-fables/#/library)
+
+#### WeChat Articles
+
+[Post 01](https://mp.weixin.qq.com/s/J6F2cQLO-w9QatHnz3yqFg) · [Post 02](https://mp.weixin.qq.com/s/5TkSi4nlVU7U5kUh6uTc4A) · [Post 03](https://mp.weixin.qq.com/s/1W5gMQXO0t_SK6zzzUDwRg) · [Post 04](https://mp.weixin.qq.com/s/Sy3KoW8l3dlpAKUYIlU9xQ)
+
+---
+
 ### Selected Work
 
 Jingjing AILab　[3D portfolio](https://jingjingtu.github.io/jingjing-ailab/) · [Illustrated edition](https://jingjingtu.github.io/jingjing-ailab-paper/)
@@ -56,15 +88,6 @@ Jingjing AILab　[3D portfolio](https://jingjingtu.github.io/jingjing-ailab/) ·
 | **Content Automation** | **[OneFable](https://jingjingtu.github.io/ai-fables/)** | Short fables explain AI concepts and connect them to product interviews. GitHub&nbsp;Actions publishes a new story each day. | [Demo](https://jingjingtu.github.io/ai-fables/)<br>[Repo](https://github.com/jingjingtu/ai-fables) |
 | **Skills & Tooling** | **AI Biweekly Report Skill** | Turn project plans, delivery records and risks into review slides and Figma frames. | Private |
 | **Interactive Product** | **[Xuanji Ge](https://jingjingtu.github.io/xuanji-ge/)** | Explore a virtual gallery with Bazi charts, tarot cards and 3D fortune sticks built with Three.js and GSAP. | [Demo](https://jingjingtu.github.io/xuanji-ge/)<br>[Repo](https://github.com/jingjingtu/xuanji-ge) |
-
----
-
-### WeChat Articles
-
-- [Article 01](https://mp.weixin.qq.com/s/J6F2cQLO-w9QatHnz3yqFg)
-- [Article 02](https://mp.weixin.qq.com/s/5TkSi4nlVU7U5kUh6uTc4A)
-- [Article 03](https://mp.weixin.qq.com/s/1W5gMQXO0t_SK6zzzUDwRg)
-- [Article 04](https://mp.weixin.qq.com/s/Sy3KoW8l3dlpAKUYIlU9xQ)
 
 ---
 
