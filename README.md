@@ -1,11 +1,11 @@
 <p align="right"><strong>简体中文</strong> · <a href="./README.en.md">English</a></p>
 
-<a href="https://jingjingtu.github.io/evallens/">
-  <img src="./assets/hero-banner-zh.jpg" width="100%" alt="静静兔的工作台：阳光极简书桌、线框显示器、点阵手账、抹茶杯与一只小白瓷兔">
+<a href="https://jingjingtu.github.io/jingjing-ailab/">
+  <img src="./assets/hero-banner-zh.jpg" width="100%" alt="静静兔 AILab · 把复杂的 AI 讲清楚，把有趣的想法做成产品。">
 </a>
 
 <p align="center">
-<a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/identity-zh.svg" alt="师静雅 · 静静兔 — AI 产品经理 · 专注 AI 评测、Agent 工作流与 0→1 产品落地"></a><br><a href="https://jingjingtu.github.io/evallens/"><img align="top" width="100%" src="./assets/featured-zh.svg" alt="EvalLens — AI 评测设计与质量管理交互演示"></a><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/sec-projects-zh.svg" alt="精选项目"></a><br><a href="https://github.com/jingjingtu/still-product-studio"><img align="top" width="100%" src="./assets/proj-still-zh.svg" alt="STILL 商品影像工作室"></a><br><a href="https://jingjingtu.github.io/fresh-fridge-3d/"><img align="top" width="100%" src="./assets/proj-fridge-zh.svg" alt="鲜有数 · Fresh Knows 3D"></a><br><a href="https://jingjingtu.github.io/ai-fables/"><img align="top" width="100%" src="./assets/proj-fables-zh.svg" alt="一则 · OneFable"></a><br><a href="https://jingjingtu.github.io/fridge-ai-research/"><img align="top" width="100%" src="./assets/proj-research-zh.svg" alt="AI 冰箱竞品与舆情调研"></a><br><a href="https://jingjingtu.github.io/xuanji-ge/"><img align="top" width="100%" src="./assets/proj-xuanji-zh.svg" alt="玄机阁 · Xuanji Ge"></a><br><a href="https://github.com/jingjingtu/ai-biweekly-report-skill"><img align="top" width="100%" src="./assets/proj-skill-zh.svg" alt="AI 双周会汇报 Skill"></a><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/capabilities-zh.svg" alt="AI 产品经理能力地图"></a><br><img align="top" width="100%" src="./assets/footer-zh.svg" alt="师静雅 · 静静兔 — 2026">
+<a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/identity-zh.svg" alt="师静雅 · 静静兔 — AI 产品经理 · 专注 AI 评测、Agent 工作流与 0→1 产品落地"></a><br><a href="https://jingjingtu.github.io/evallens/"><img align="top" width="100%" src="./assets/featured-zh.svg" alt="EvalLens — AI 评测设计与质量管理交互演示"></a><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/sec-projects-zh.svg" alt="精选项目"></a><br><a href="https://github.com/jingjingtu/agent-workshop"><img align="top" width="100%" src="./assets/proj-workshop-zh.svg" alt="Agent 工坊 — 从需求推导 Agent 方案，也能从代码反查遗漏的需求"></a><br><a href="https://github.com/jingjingtu/Pinchy"><img align="top" width="100%" src="./assets/proj-pinchy-zh.svg" alt="Pinchy 小钳 — 手机扫码遥控 Mac · 触控板、键盘、演示翻页与双向传文件"></a><br><a href="https://github.com/jingjingtu/ai-product-playbook"><img align="top" width="100%" src="./assets/proj-playbook-zh.svg" alt="AI Product Playbook — AI 产品实践手册 · 从用户任务写到评测用例和验收标准"></a><br><a href="https://github.com/jingjingtu/still-product-studio"><img align="top" width="100%" src="./assets/proj-still-zh.svg" alt="STILL 商品影像工作室"></a><br><a href="https://jingjingtu.github.io/fresh-fridge-3d/"><img align="top" width="100%" src="./assets/proj-fridge-zh.svg" alt="鲜有数 · Fresh Knows 3D"></a><br><a href="https://jingjingtu.github.io/ai-fables/"><img align="top" width="100%" src="./assets/proj-fables-zh.svg" alt="一则 · OneFable"></a><br><a href="https://jingjingtu.github.io/fridge-ai-research/"><img align="top" width="100%" src="./assets/proj-research-zh.svg" alt="AI 冰箱竞品与舆情调研"></a><br><a href="https://jingjingtu.github.io/xuanji-ge/"><img align="top" width="100%" src="./assets/proj-xuanji-zh.svg" alt="玄机阁 · Xuanji Ge"></a><br><img align="top" width="100%" src="./assets/proj-skill-zh.svg" alt="AI 双周会汇报 Skill"><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/capabilities-zh.svg" alt="AI 产品经理能力地图"></a><br><img align="top" width="100%" src="./assets/footer-zh.svg" alt="师静雅 · 静静兔 — 2026">
 </p>
 
 <br>
@@ -30,25 +30,32 @@
 
 ### 关于我
 
-你好，我是 **师静雅（静静兔）**，一名 **AI 产品经理**。
+你好，我是 **师静雅（静静兔）**，一名有交互设计背景的 **AI 产品经理**。
 
-我长期深耕复杂业务系统与 C 端产品，现在把「问题拆解 + 产品体验 + AI 工程实践」结合起来，聚焦 **AI 产品定义、Agent 工作流编排、评测体系建设与自动化 Skills 沉淀**。
+做交互设计时，我常观察用户在哪一步停了下来。今天评测 AI，我关心的也是下一步。**用户拿到这个回答，能继续把事情做完吗？**
 
-> 把想法拆清楚，把 AI 做成能用、可验收、敢上线的产品。
+在 [Agent 工坊](https://github.com/jingjingtu/agent-workshop/tree/main/evals) 里，我拿“每天”做了一组对照实验。“每天收到几百张工单”说的是业务量，“每天早上八点处理积压工单”才需要定时任务。只靠关键词选技术方案，很容易把前一句也当成调度需求。
+
+我也喜欢从生活里找产品灵感。冰箱里忘了吃的菜，变成了「鲜有数」。学 AI 时碰到的抽象概念，变成了「一则」里的小故事。
 
 ---
 
 ### 代表项目与在线入口
 
+静静兔 AILab　[3D 作品集](https://jingjingtu.github.io/jingjing-ailab/) · [手绘版](https://jingjingtu.github.io/jingjing-ailab-paper/)
+
 | 能力维度 | 项目 | 说明 | 入口 |
 | :--- | :--- | :--- | :--- |
-| **评测与质量管理** | **EvalLens** | PRD 拆解 → 用例与评测集 → 模拟执行 → 报告 → 答卷复核 → 上线评审（虚构办公助手演示） | [在线体验](https://jingjingtu.github.io/evallens/) · [源码](https://github.com/jingjingtu/evallens) |
-| **Agent 与多模态** | **STILL 商品影像工作室** | 基于 Dify Chatflow 的商品图生成 Agent：浏览器压缩、真实节点流式进度、无伪造进度条与任务续跑 | [源码](https://github.com/jingjingtu/still-product-studio) |
-| **0→1 产品原型** | **鲜有数 · Fresh Knows 3D** | 拍一下 / 说一句 / 拍小票入库的复古 3D 冰箱交互演示（Blender + Three.js + GSAP + 端侧 OCR） | [在线体验](https://jingjingtu.github.io/fresh-fridge-3d/) · [源码](https://github.com/jingjingtu/fresh-fridge-3d) |
-| **竞品与舆情洞察** | **AI 冰箱 × 食材管理调研** | 主流 AI 冰箱能力与同步可行性评估、混合架构建议，及 X（120 帖）/ 小红书舆情定量定性分析 | [在线报告](https://jingjingtu.github.io/fridge-ai-research/) · [源码](https://github.com/jingjingtu/fridge-ai-research) |
-| **内容产品与自动化** | **一则 · OneFable** | 每天一则故事读懂一个 AI 概念（寓言 → 揭晓 → 隐喻 → PM 面试话术），接入 Codex + 定时自动发布 | [在线体验](https://jingjingtu.github.io/ai-fables/) · [源码](https://github.com/jingjingtu/ai-fables) |
-| **Skills 与效率工程** | **AI 双周会汇报 Skill** | 将项目计划、交付证据与风险取舍渲染为可验收的 `1920×1080` 深色科技风汇报页与结构化画板 | [源码](https://github.com/jingjingtu/ai-biweekly-report-skill) |
-| **交互体验探索** | **玄机阁 · Xuanji Ge** | 融合命盘、塔罗与 3D 签筒（Three.js + GSAP）的传统文化数字展馆 | [在线体验](https://jingjingtu.github.io/xuanji-ge/) · [源码](https://github.com/jingjingtu/xuanji-ge) |
+| **Agent&nbsp;设&#8288;计** | **[Agent 工坊](https://github.com/jingjingtu/agent-workshop)** | 从产品需求推导技术方案，列出待确认的问题和验收方法，也能对照现有代码检查需求遗漏。 | [项目](https://github.com/jingjingtu/agent-workshop)<br>[评测](https://github.com/jingjingtu/agent-workshop/tree/main/evals) |
+| **跨端工具** | **[Pinchy 小钳](https://github.com/jingjingtu/Pinchy/releases/latest)** | 在同一 Wi-Fi 下用手机扫码连接 Mac，控制光标、输入文字、翻页演示，或在两台设备间传文件。 | [发&#8288;布&#8288;页](https://github.com/jingjingtu/Pinchy/releases/latest)<br>[源码](https://github.com/jingjingtu/Pinchy) |
+| **产品方法** | **[AI&nbsp;Product&nbsp;Playbook](https://github.com/jingjingtu/ai-product-playbook)** | 以 AI 界面评审为例，把用户任务写成 PRD、可复查的样例和上线验收标准，附本地回归测试。 | [手册](https://github.com/jingjingtu/ai-product-playbook) |
+| **评测体系** | **[EvalLens](https://jingjingtu.github.io/evallens/)** | 以虚构办公助手为例，从 PRD 拆解到评测集设计、模拟执行、答卷复核和上线评审。 | [体验](https://jingjingtu.github.io/evallens/)<br>[源码](https://github.com/jingjingtu/evallens) |
+| **多模态** | **[STILL 商品影像](https://github.com/jingjingtu/still-product-studio)** | 用 Dify Chatflow 生成商品场景图。用户能查看各节点的进度，任务中断后可继续生成。 | [源码](https://github.com/jingjingtu/still-product-studio) |
+| **产品原型** | **[鲜有数 · 3D 冰箱](https://jingjingtu.github.io/fresh-fridge-3d/)** | 拍照、语音或小票识别录入食材，在 3D 冰箱里查看保鲜期。基于 Three.js、GSAP 与端侧 OCR。 | [体验](https://jingjingtu.github.io/fresh-fridge-3d/)<br>[源码](https://github.com/jingjingtu/fresh-fridge-3d) |
+| **用户研究** | **[AI 冰箱调研](https://jingjingtu.github.io/fridge-ai-research/)** | 对比主流 AI 冰箱的食材同步方案，结合 X 上的 120 条帖子和小红书评论，分析用户录入食材时的困难。 | [报告](https://jingjingtu.github.io/fridge-ai-research/)<br>[源码](https://github.com/jingjingtu/fridge-ai-research) |
+| **内容自动化** | **[一则 · OneFable](https://jingjingtu.github.io/ai-fables/)** | 用寓言解释 AI 概念，读完故事再揭晓技术原理，支持打卡与收藏。通过 GitHub&nbsp;Actions&nbsp;定&#8288;时&#8288;发&#8288;布。 | [体验](https://jingjingtu.github.io/ai-fables/)<br>[源码](https://github.com/jingjingtu/ai-fables) |
+| **效率工具** | **AI 双周会汇报 Skill** | 将项目计划、交付记录和风险整理成 1920 × 1080 汇报页与 Figma 画板。 | 未公开 |
+| **交互体验** | **[玄机阁 · Xuanji Ge](https://jingjingtu.github.io/xuanji-ge/)** | 融合命盘、塔罗与 3D 签筒（Three.js + GSAP）的传统文化数字展馆。 | [体验](https://jingjingtu.github.io/xuanji-ge/)<br>[源码](https://github.com/jingjingtu/xuanji-ge) |
 
 ---
 

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="62" viewBox="0 520 1080 62" role="img" aria-label="一则 · OneFable — 每天一则故事读懂 AI 概念 · Codex 定时自动发布流水线">
-  <title>一则 · OneFable — 每天一则故事读懂 AI 概念 · Codex 定时自动发布流水线</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="62" viewBox="0 520 1080 62" role="img" aria-label="一则 · OneFable — 每天一则故事读懂 AI 概念 · GitHub Actions 每日发布">
+  <title>一则 · OneFable — 每天一则故事读懂 AI 概念 · GitHub Actions 每日发布</title>
   <defs>
     <pattern id="d_proj_fables" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="0.7" class="dot-fill"/>
@@ -84,7 +84,7 @@ text {
       </g>
     
       <text class="fg" x="154" y="556.2" font-size="16" font-weight="460" letter-spacing="0.2">一则 · OneFable</text>
-      <text class="muted" x="415" y="556.0" font-size="13.8" font-weight="350" letter-spacing="0.1">每天一则故事读懂 AI 概念 · Codex 定时自动发布流水线</text>
+      <text class="muted" x="415" y="556.0" font-size="13.8" font-weight="350" letter-spacing="0.1">每天一则故事读懂 AI 概念 · GitHub Actions 每日发布</text>
       <g transform="translate(944 545.5) scale(0.82)"><path d="M0 14L14 0M2 0H14V12" fill="none" stroke="currentColor" opacity="0.48" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></g>
       <path class="rule" d="M84 581H996"/>
     

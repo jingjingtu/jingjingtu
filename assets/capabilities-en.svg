@@ -102,7 +102,7 @@ text {
             <text class="mono accent" x="15" y="23" font-size="10.2" letter-spacing="0.8" font-weight="500">03</text>
             <text class="fg" x="40" y="23.5" font-size="14.2" font-weight="500" letter-spacing="0.2">Agent &amp; Workflow</text>
             <text class="muted" x="15" y="45" font-size="11.9" font-weight="350">Dify Chatflow · real state &amp; retry</text>
-            <text class="mono subtle" x="15" y="64" font-size="9.6" letter-spacing="0.3">still-product-studio</text>
+            <text class="mono subtle" x="15" y="64" font-size="9.6" letter-spacing="0.3">agent-workshop · still-product-studio</text>
           </g>
         
           <g transform="translate(122, 920)">
@@ -117,7 +117,7 @@ text {
             <rect class="surface" x="0" y="0" width="266" height="78" rx="9" stroke="currentColor" stroke-opacity="0.11" stroke-width="0.9"/>
             <text class="mono accent" x="15" y="23" font-size="10.2" letter-spacing="0.8" font-weight="500">05</text>
             <text class="fg" x="40" y="23.5" font-size="14.2" font-weight="500" letter-spacing="0.2">Skills &amp; Automation</text>
-            <text class="muted" x="15" y="45" font-size="11.9" font-weight="350">Scheduled Codex pipeline &amp; Skills</text>
+            <text class="muted" x="15" y="45" font-size="11.9" font-weight="350">GitHub Actions scheduling &amp; Skills</text>
             <text class="mono subtle" x="15" y="64" font-size="9.6" letter-spacing="0.3">ai-fables · ai-biweekly-report-skill</text>
           </g>
         
@@ -126,7 +126,7 @@ text {
             <text class="mono accent" x="15" y="23" font-size="10.2" letter-spacing="0.8" font-weight="500">06</text>
             <text class="fg" x="40" y="23.5" font-size="14.2" font-weight="500" letter-spacing="0.2">Systems &amp; Product</text>
             <text class="muted" x="15" y="45" font-size="11.9" font-weight="350">Complex workflows · B2B/B2C shipping</text>
-            <text class="mono subtle" x="15" y="64" font-size="9.6" letter-spacing="0.3">ai-product · system-thinking</text>
+            <text class="mono subtle" x="15" y="64" font-size="9.6" letter-spacing="0.3">ai-product-playbook · Pinchy</text>
           </g>
         
       <path class="rule" d="M84 1023H996"/>

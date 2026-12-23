@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="62" viewBox="0 396 1080 62" role="img" aria-label="Agent Workshop — Design agents from a brief and check code against requirements">
+  <title>Agent Workshop — Design agents from a brief and check code against requirements</title>
+  <defs>
+    <pattern id="d_proj_workshop" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.7" class="dot-fill"/>
+    </pattern>
+
+  </defs>
+  <style>:root {
+  color: #141414;
+  --bg: #ffffff;
+  --fg: #141414;
+  --fg-muted: #5c5c5c;
+  --fg-subtle: #888888;
+  --accent: #2c6f5e;
+  --surface: #f7f7f5;
+  --ring: rgba(20,20,20,0.16);
+  --dot: rgba(20,20,20,0.065);
+  --line-outer: rgba(20,20,20,0.32);
+  --line-inner: rgba(20,20,20,0.22);
+  --line-dash: rgba(20,20,20,0.18);
+  --rule: rgba(20,20,20,0.10);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #f0f0ee;
+    --bg: #0d1117;
+    --fg: #f0f0ee;
+    --fg-muted: #a3a8b0;
+    --fg-subtle: #707782;
+    --accent: #68c2a8;
+    --surface: #151b23;
+    --ring: rgba(240,240,238,0.20);
+    --dot: rgba(240,240,238,0.075);
+    --line-outer: rgba(240,240,238,0.28);
+    --line-inner: rgba(240,240,238,0.18);
+    --line-dash: rgba(240,240,238,0.19);
+    --rule: rgba(240,240,238,0.11);
+  }
+}
+.bg { fill: var(--bg); }
+.fg { fill: var(--fg); }
+.muted { fill: var(--fg-muted); }
+.subtle { fill: var(--fg-subtle); }
+.accent { fill: var(--accent); }
+.accent-stroke { stroke: var(--accent); }
+.surface { fill: var(--surface); }
+text {
+  font-family: -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue","Segoe UI",Arial,sans-serif;
+  -webkit-font-smoothing: antialiased;
+  font-kerning: normal;
+}
+.mono { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; }
+.frame-outer { fill: none; stroke: var(--line-outer); stroke-width: 1.05; }
+.frame-inner { fill: none; stroke: var(--line-inner); stroke-width: 0.9; }
+.guide { fill: none; stroke: var(--line-dash); stroke-width: 0.85; stroke-dasharray: 2.7 3.7; }
+.rule { fill: none; stroke: var(--rule); stroke-width: 0.9; }
+.dot-fill { fill: var(--dot); }
+.cursor { animation: blink 1.6s ease-in-out infinite; }
+@keyframes blink { 0%, 100% { opacity: 0.78; } 50% { opacity: 0.12; } }
+.pulse { animation: pulse 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes pulse { 0%, 100% { opacity: 0.85; transform: scale(1); } 50% { opacity: 0.35; transform: scale(1.22); } }
+.bar1 { animation: eq1 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+.bar2 { animation: eq2 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+.bar3 { animation: eq3 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+.bar4 { animation: eq4 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+@keyframes eq1 { 0%,100%{transform:scaleY(0.55)} 35%{transform:scaleY(1)} 70%{transform:scaleY(0.7)} }
+@keyframes eq2 { 0%,100%{transform:scaleY(0.95)} 40%{transform:scaleY(0.5)} 75%{transform:scaleY(0.88)} }
+@keyframes eq3 { 0%,100%{transform:scaleY(0.65)} 30%{transform:scaleY(0.98)} 65%{transform:scaleY(0.45)} }
+@keyframes eq4 { 0%,100%{transform:scaleY(0.8)} 45%{transform:scaleY(1)} 80%{transform:scaleY(0.58)} }
+@media (prefers-reduced-motion: reduce) {
+  .cursor, .pulse, .bar1, .bar2, .bar3, .bar4 { animation: none; }
+}</style>
+  <g>
+    <rect class="bg" x="0" y="0" width="1080" height="1120"/>
+    <rect x="0" y="0" width="1080" height="1120" fill="url(#d_proj_workshop)"/>
+    <rect class="frame-outer" x="60" y="24" width="960" height="1072" rx="28"/>
+    <rect class="frame-inner" x="84" y="48" width="912" height="1024" rx="12"/>
+    <path class="guide" d="M122 24V1096M958 24V1096"/>
+
+
+      <g transform="translate(122, 417.0) scale(0.84)" fill="none" stroke="currentColor" opacity="0.68" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="8" y="2" width="8" height="6" rx="1.4"/><path d="M12 8v4M5 16v-4h14v4"/><rect x="1" y="16" width="8" height="6" rx="1.4"/><rect x="15" y="16" width="8" height="6" rx="1.4"/>
+      </g>
+
+      <text class="fg" x="154" y="432.2" font-size="16" font-weight="460" letter-spacing="0.2">Agent Workshop</text>
+      <text class="muted" x="415" y="432.0" font-size="13.8" font-weight="350" letter-spacing="0.1">Design agents from a brief and check code against requirements</text>
+      <g transform="translate(944 421.5) scale(0.82)"><path d="M0 14L14 0M2 0H14V12" fill="none" stroke="currentColor" opacity="0.48" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <path class="rule" d="M84 457H996"/>
+
+  </g>
+</svg>
