@@ -1,7 +1,7 @@
 <p align="right"><a href="#selected-work">Projects</a> · <a href="#writing">Writing</a> · <a href="#connect">Contact</a>　/　<a href="./README.md">简体中文</a> · <strong>English</strong></p>
 
 <a href="https://jingjingtu.github.io/jingjing-ailab/">
-  <img src="./assets/hero-motion-en.svg" width="100%" alt="Jingjing Tu · Ten years in, from interaction designer to AI product manager. What should AI do? What should we decide?">
+  <img src="./assets/hero-motion-en.svg" width="100%" alt="Jingjing Tu · AI Product Manager. Find where people get stuck. Then decide how AI can help. Can people spot a mistake and take over?">
 </a>
 
 <a href="https://jingjingtu.github.io/jingjing-ailab/">
@@ -26,11 +26,15 @@
 
 ### About
 
-I'm **Jingjing Tu**. I started out in interaction design ten years ago. Today I'm an **AI product manager**.
+I'm **Jingjing Tu**, an **AI product manager** working on agent workflows and AI evaluation. Here are two decisions behind my projects.
 
-As a designer, I watched for the step where someone got stuck. Now I also ask **which steps AI should handle** and how people can spot a mistake and take over.
+**When should a task run automatically?** [Agent Review Desk](https://github.com/jingjingtu/agent-review-desk/tree/main/evals) used to require a scheduler whenever a brief mentioned “daily.” But “support gets hundreds of tickets a day” describes volume. I changed the rule to ask who starts the work. “Clear the backlog at 8 a.m. every day” specifies a schedule.
 
-In [Agent Review Desk](https://github.com/jingjingtu/agent-review-desk/tree/main/evals), I tested the difference between daily ticket volume and a daily scheduled task. Across 48 synthetic cases, the baseline incorrectly required a scheduler in 24 of 32 cases where it was not required. The revised offline rules made no such errors on this regression set.
+I reran the 48 synthetic cases used to tune the rules. Of the 32 cases where scheduling was optional or unnecessary, the old rule incorrectly required it in 24. The new rule did so in none. These results apply only to this regression set.
+
+**What can AI infer from a screenshot?** In my [UI review assistant example](https://github.com/jingjingtu/ai-product-playbook#我怎么把设计判断写进-prd), the model can point out that two buttons look alike in size and color. A claim that people often click the wrong one needs evidence from usage data or user feedback.
+
+Ten years into my career, I still draw on a habit from interaction design. Once someone gets an answer, I watch whether they can take the next step.
 
 Outside work, I explain AI through stories in OneFable and build everyday tools like Fresh Knows and Pinchy.
 
