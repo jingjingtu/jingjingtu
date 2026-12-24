@@ -26,17 +26,10 @@
 
 ### About
 
-I'm **Jingjing Tu**, an **AI product manager** working on agent workflows and AI evaluation. Here are two decisions behind my projects.
-
-**When should a task run automatically?** [Agent Review Desk](https://github.com/jingjingtu/agent-review-desk/tree/main/evals) used to require a scheduler whenever a brief mentioned “daily.” But “support gets hundreds of tickets a day” describes volume. I changed the rule to ask who starts the work. “Clear the backlog at 8 a.m. every day” specifies a schedule.
-
-I reran the 48 synthetic cases used to tune the rules. Of the 32 cases where scheduling was optional or unnecessary, the old rule incorrectly required it in 24. The new rule did so in none. These results apply only to this regression set.
-
-**What can AI infer from a screenshot?** In my [UI review assistant example](https://github.com/jingjingtu/ai-product-playbook#我怎么把设计判断写进-prd), the model can point out that two buttons look alike in size and color. A claim that people often click the wrong one needs evidence from usage data or user feedback.
-
-Ten years into my career, I still draw on a habit from UX design. Once someone gets an answer, I watch whether they can take the next step.
-
-Outside work, I explain AI through stories in OneFable and build everyday tools like Fresh Knows and Pinchy.
+- **AI Product Manager** focused on agent workflows and AI evaluation
+- **10 years across product and experience design**, watching whether people can finish the task
+- **Product judgment**, deciding what AI should automate and what should stay with people
+- **Validation**, using project work, evaluation data, and release criteria to test decisions
 
 ---
 
