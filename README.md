@@ -1,7 +1,7 @@
 <p align="right"><a href="#代表项目与在线入口">项目</a> · <a href="#写作">写作</a> · <a href="#交流与联系">联系</a>　/　<strong>简体中文</strong> · <a href="./README.en.md">English</a></p>
 
 <a href="https://jingjingtu.github.io/jingjing-ailab/">
-  <img src="./assets/hero-motion-zh.svg" width="100%" alt="静静兔 AILab · 把复杂的 AI 讲清楚，把有趣的想法做成产品。">
+  <img src="./assets/hero-motion-zh.svg" width="100%" alt="静静兔 · 入行十年，从交互设计到 AI 产品经理。哪一步交给 AI，哪一步留给人判断？">
 </a>
 
 <a href="https://jingjingtu.github.io/jingjing-ailab/">
@@ -9,7 +9,7 @@
 </a>
 
 <p align="center">
-<a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/identity-zh.svg" alt="师静雅 · 静静兔 — AI 产品经理 · 专注 AI 评测、Agent 工作流与 0→1 产品落地"></a><br><a href="https://jingjingtu.github.io/evallens/"><img align="top" width="100%" src="./assets/featured-zh.svg" alt="EvalLens — AI 评测设计与质量管理交互演示"></a><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/sec-projects-zh.svg" alt="精选项目"></a><br><a href="https://github.com/jingjingtu/agent-review-desk"><img align="top" width="100%" src="./assets/proj-workshop-zh.svg" alt="Agent 评审台 — 从需求推导 Agent 方案，也能从代码反查遗漏的需求"></a><br><a href="https://github.com/jingjingtu/Pinchy"><img align="top" width="100%" src="./assets/proj-pinchy-zh.svg" alt="Pinchy 小钳 — 手机扫码遥控 Mac · 触控板、键盘、演示翻页与双向传文件"></a><br><a href="https://github.com/jingjingtu/ai-product-playbook"><img align="top" width="100%" src="./assets/proj-playbook-zh.svg" alt="AI Product Playbook — AI 产品实践手册 · 从用户任务写到评测用例和验收标准"></a><br><a href="https://github.com/jingjingtu/still-product-studio"><img align="top" width="100%" src="./assets/proj-still-zh.svg" alt="STILL 商品影像工作室"></a><br><a href="https://jingjingtu.github.io/fresh-fridge-3d/"><img align="top" width="100%" src="./assets/proj-fridge-zh.svg" alt="鲜有数 · Fresh Knows 3D"></a><br><a href="https://jingjingtu.github.io/ai-fables/"><img align="top" width="100%" src="./assets/proj-fables-zh.svg" alt="一则 · OneFable"></a><br><a href="https://jingjingtu.github.io/fridge-ai-research/"><img align="top" width="100%" src="./assets/proj-research-zh.svg" alt="AI 冰箱竞品与舆情调研"></a><br><a href="https://jingjingtu.github.io/xuanji-ge/"><img align="top" width="100%" src="./assets/proj-xuanji-zh.svg" alt="玄机阁 · Xuanji Ge"></a><br><img align="top" width="100%" src="./assets/proj-skill-zh.svg" alt="AI 双周会汇报 Skill"><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/capabilities-zh.svg" alt="AI 产品经理能力地图"></a><br><img align="top" width="100%" src="./assets/footer-zh.svg" alt="师静雅 · 静静兔 — 2026">
+<a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/identity-zh.svg" alt="静静兔 — AI 产品经理 · 专注 AI 评测、Agent 工作流与 0→1 产品落地"></a><br><a href="https://jingjingtu.github.io/evallens/"><img align="top" width="100%" src="./assets/featured-zh.svg" alt="EvalLens — AI 评测设计与质量管理交互演示"></a><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/sec-projects-zh.svg" alt="精选项目"></a><br><a href="https://github.com/jingjingtu/agent-review-desk"><img align="top" width="100%" src="./assets/proj-workshop-zh.svg" alt="Agent 评审台 — 从需求推导 Agent 方案，也能从代码反查遗漏的需求"></a><br><a href="https://github.com/jingjingtu/Pinchy"><img align="top" width="100%" src="./assets/proj-pinchy-zh.svg" alt="Pinchy 小钳 — 手机扫码遥控 Mac · 触控板、键盘、演示翻页与双向传文件"></a><br><a href="https://github.com/jingjingtu/ai-product-playbook"><img align="top" width="100%" src="./assets/proj-playbook-zh.svg" alt="AI Product Playbook — AI 产品实践手册 · 从用户任务写到评测用例和验收标准"></a><br><a href="https://github.com/jingjingtu/still-product-studio"><img align="top" width="100%" src="./assets/proj-still-zh.svg" alt="STILL 商品影像工作室"></a><br><a href="https://jingjingtu.github.io/fresh-fridge-3d/"><img align="top" width="100%" src="./assets/proj-fridge-zh.svg" alt="鲜有数 · Fresh Knows 3D"></a><br><a href="https://jingjingtu.github.io/ai-fables/"><img align="top" width="100%" src="./assets/proj-fables-zh.svg" alt="一则 · OneFable"></a><br><a href="https://jingjingtu.github.io/fridge-ai-research/"><img align="top" width="100%" src="./assets/proj-research-zh.svg" alt="AI 冰箱竞品与舆情调研"></a><br><a href="https://jingjingtu.github.io/xuanji-ge/"><img align="top" width="100%" src="./assets/proj-xuanji-zh.svg" alt="玄机阁 · Xuanji Ge"></a><br><img align="top" width="100%" src="./assets/proj-skill-zh.svg" alt="AI 双周会汇报 Skill"><br><a href="https://github.com/jingjingtu?tab=repositories"><img align="top" width="100%" src="./assets/capabilities-zh.svg" alt="AI 产品经理能力地图"></a><br><img align="top" width="100%" src="./assets/footer-zh.svg" alt="静静兔 — 2026">
 </p>
 
 <p align="center">
@@ -26,9 +26,9 @@
 
 ### 关于我
 
-你好，我是 **师静雅（静静兔）**，一名有交互设计背景的 **AI 产品经理**。
+你好，我是 **静静兔**。十年前，我从交互设计入行。现在，我是一名 **AI 产品经理**。
 
-做交互设计时，我常观察用户在哪一步停了下来。今天评测 AI，我关心的也是下一步。**用户拿到这个回答，能继续把事情做完吗？**
+做交互设计时，我常看用户在哪一步停了下来。现在我会多问两句。**这一步适合交给 AI 吗？如果 AI 判断错了，用户怎么发现、怎么接手？**
 
 在 [Agent 评审台](https://github.com/jingjingtu/agent-review-desk/tree/main/evals) 里，我把“每天收到工单”和“每天定时处理工单”分开评审。用 48 条合成需求回放，旧规则把 32 条非必选需求中的 24 条判成必选。调整后的离线规则在这组回归样本上没有再误选。
 

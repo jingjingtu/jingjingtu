@@ -88,7 +88,7 @@ text {
         <circle cx="12.8" cy="15" r="0.6" fill="currentColor" stroke="none"/>
       </g>
     
-      <text class="muted" x="152" y="1060" font-size="13.2" font-weight="360">师静雅 · 静静兔  —  把想法拆清楚，把 AI 做成能用的产品。</text>
+      <text class="muted" x="152" y="1060" font-size="13.2" font-weight="360">静静兔  —  从交互设计到 AI 产品经理</text>
       <text class="mono subtle" x="958" y="1059" font-size="10.2" letter-spacing="1.0" text-anchor="end">2026 · JINGJINGTU</text>
     
   </g>
