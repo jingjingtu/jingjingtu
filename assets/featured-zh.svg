@@ -80,9 +80,9 @@ text {
     <rect x="0" y="0" width="1080" height="1120" fill="url(#d_featured)"/>
     <rect class="frame-outer" x="60" y="24" width="960" height="1072" rx="28"/>
     <rect class="frame-inner" x="84" y="48" width="912" height="1024" rx="12"/>
-    <path class="guide" d="M122 24V1096M958 24V1096"/>
+    <path class="guide" d="M103 24V1096M977 24V1096"/>
     
-      <path class="guide" d="M0 212H1080M0 296H1080"/>
+      <path class="guide" d="M0 187H1080M0 289H1080"/>
       
       <g transform="translate(122, 224)" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
         <rect x="0" y="0" width="38" height="38" rx="9" stroke-opacity="0.22" stroke-width="1"/>

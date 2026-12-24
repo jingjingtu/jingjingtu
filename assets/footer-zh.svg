@@ -76,7 +76,7 @@ text {
     <rect x="0" y="0" width="1080" height="1120" fill="url(#d_footer)"/>
     <rect class="frame-outer" x="60" y="24" width="960" height="1072" rx="28"/>
     <rect class="frame-inner" x="84" y="48" width="912" height="1024" rx="12"/>
-    <path class="guide" d="M122 24V1096M958 24V1096"/>
+    <path class="guide" d="M103 24V1096M977 24V1096"/>
     
       <path class="guide" d="M84 1060V1120M996 1060V1120M0 1072H96M984 1072H1080"/>
       

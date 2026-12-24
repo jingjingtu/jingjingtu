@@ -76,7 +76,7 @@ text {
     <rect x="0" y="0" width="1080" height="1120" fill="url(#d_sec_projects)"/>
     <rect class="frame-outer" x="60" y="24" width="960" height="1072" rx="28"/>
     <rect class="frame-inner" x="84" y="48" width="912" height="1024" rx="12"/>
-    <path class="guide" d="M122 24V1096M958 24V1096"/>
+    <path class="guide" d="M103 24V1096M977 24V1096"/>
     
       <text class="muted" x="122" y="370" font-size="14.5" font-weight="450" letter-spacing="0.4">精选项目  ·  Selected Projects</text>
       <text class="mono subtle" x="958" y="369" font-size="10.5" letter-spacing="1.0" text-anchor="end">09 ITEMS</text>
