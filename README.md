@@ -3,14 +3,14 @@
 <a href="https://jingjingtu.github.io/jingjing-ailab/">
   <picture>
     <source media="(max-width: 680px)" srcset="./assets/hero-motion-small-zh.svg">
-    <img src="./assets/hero-motion-zh.svg" width="100%" alt="静静兔 · AI 产品经理。判断产品价值，划定 AI 的边界。设计 Agent 工作流，用评测验证效果。">
+    <img src="./assets/hero-motion-misans-zh.svg" width="100%" alt="静静兔 · AI 产品经理。判断产品价值，划定 AI 的边界。设计 Agent 工作流，用评测验证效果。">
   </picture>
 </a>
 
 <a href="https://jingjingtu.github.io/jingjing-ailab/">
   <picture>
     <source media="(max-width: 680px)" srcset="./assets/open-lab-small-zh.svg">
-    <img src="./assets/open-lab-zh.svg" width="100%" alt="打开静静兔 AILab 个人网站">
+    <img src="./assets/open-lab-compact-zh.svg" width="100%" alt="打开静静兔 AILab 个人网站">
   </picture>
 </a>
 
