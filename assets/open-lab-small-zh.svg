@@ -1,0 +1,25 @@
+<svg width="418" height="37" viewBox="-14 0 418 37" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="打开个人网站">
+<title>个人网站 · jingjingtu.github.io/jingjing-ailab/</title>
+<style>
+text{font:9.6px ui-monospace,Menlo,Consolas,monospace;fill:#c2c6c9}
+.mask{animation:type 2s .18s steps(36,end) backwards}
+.cursor{animation:blink 2.1s ease-in-out infinite}
+.arrow{animation:go 9s ease-in-out infinite}
+@keyframes type{from{transform:translateX(-205px)}to{transform:translateX(0)}}
+@keyframes blink{0%,100%{opacity:.74}50%{opacity:.24}}
+@keyframes go{0%,17%,31%,100%{transform:translate(0,0)}24%{transform:translate(1px,-1px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="390" height="37" rx="8" fill="#202123"/>
+<g fill="#c2d593"><circle cx="10" cy="18.5" r="1.8" opacity="0.8"/><circle cx="16" cy="18.5" r="1.8" opacity="0.49"/><circle cx="22" cy="18.5" r="1.8" opacity="0.25"/></g>
+<text x="30" y="22"><tspan fill="#bdcd8b">$</tspan> open</text>
+<text x="70" y="22" textLength="205" lengthAdjust="spacingAndGlyphs">jingjingtu.github.io/jingjing-ailab/</text>
+<defs><clipPath id="cursorArea"><rect width="287" height="37"/></clipPath></defs>
+<g clip-path="url(#cursorArea)"><g class="mask">
+<rect x="275" y="4" width="215" height="29" fill="#202123"/>
+<rect class="cursor" x="278" y="13" width="3" height="11" fill="#baca86"/>
+</g></g>
+<g transform="translate(7 0)"><rect x="298" y="7" width="70" height="23" rx="11.5" fill="#dcfc20"/>
+<text x="327.5" y="22" text-anchor="middle" style="font:520 10.25px -apple-system,'PingFang SC',Arial,sans-serif;fill:#161810">个人网站</text>
+<path class="arrow" d="M352.5 21.6l6.2 -6.2m-6.2 0h6.2v6.2" stroke="#161810" stroke-width="1.22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g></svg>

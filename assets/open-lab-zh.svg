@@ -1,24 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="906" height="82" viewBox="0 0 906 82" role="img" aria-label="个人网站 · jingjingtu.github.io/jingjing-ailab/">
-  <title>个人网站 · jingjingtu.github.io/jingjing-ailab/</title>
-  <style>
-    text{font:22px ui-monospace,Menlo,Consolas,monospace;fill:#f6f6f2}
-    .mask{animation:type 9s steps(36,end) infinite}
-    .cursor{animation:blink 1.15s step-end infinite}
-    .arrow{animation:go 9s ease-in-out infinite}
-    @keyframes type{29%,94%{transform:translateX(0)}0%,2%,100%{transform:translateX(-468px)}}
-    @keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
-    @keyframes go{0%,8%,21%,100%{transform:translate(0,0)}14%{transform:translate(4px,-4px)}}
-    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
-  </style>
-  <rect x="1" y="1" width="904" height="80" rx="18" fill="#191a1c" stroke="#38393a"/>
-  <g fill="#dcfc20"><circle cx="30" cy="41" r="5.8"/><circle cx="49" cy="41" r="5.8" opacity=".58"/><circle cx="68" cy="41" r="5.8" opacity=".23"/></g>
-  <text x="98" y="49"><tspan fill="#dcfc20">$</tspan> open</text>
-  <text x="190" y="49" textLength="468" lengthAdjust="spacingAndGlyphs">jingjingtu.github.io/jingjing-ailab/</text>
-  <g class="mask">
-    <rect x="658" y="18" width="506" height="48" fill="#191a1c"/>
-    <rect class="cursor" x="661" y="29" width="10" height="25" fill="#dcfc20"/>
-  </g>
-  <rect x="704" y="13" width="185" height="56" rx="28" fill="#dcfc20"/>
-  <text x="781" y="50" text-anchor="middle" style="font:650 25px -apple-system,'PingFang SC',Arial,sans-serif;fill:#121313">个人网站</text>
-  <path class="arrow" d="M845 50L864 31M846 31H864V49" stroke="#121313" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-</svg>
+<svg width="1019.25" height="51" viewBox="-56.625 0 1019.25 51" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="打开个人网站">
+<title>个人网站 · jingjingtu.github.io/jingjing-ailab/</title>
+<style>
+text{font:17px ui-monospace,Menlo,Consolas,monospace;fill:#c2c6c9}
+.mask{animation:type 2s .18s steps(36,end) backwards}
+.cursor{animation:blink 2.1s ease-in-out infinite}
+.arrow{animation:go 9s ease-in-out infinite}
+@keyframes type{from{transform:translateX(-376px)}to{transform:translateX(0)}}
+@keyframes blink{0%,100%{opacity:.74}50%{opacity:.24}}
+@keyframes go{0%,17%,31%,100%{transform:translate(0,0)}24%{transform:translate(1px,-1px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="906" height="51" rx="11" fill="#202123"/>
+<g fill="#c2d593"><circle cx="23" cy="25.5" r="3.4" opacity="0.8"/><circle cx="36" cy="25.5" r="3.4" opacity="0.49"/><circle cx="49" cy="25.5" r="3.4" opacity="0.25"/></g>
+<text x="76" y="31"><tspan fill="#bdcd8b">$</tspan> open</text>
+<text x="149" y="31" textLength="376" lengthAdjust="spacingAndGlyphs">jingjingtu.github.io/jingjing-ailab/</text>
+<defs><clipPath id="cursorArea"><rect width="537" height="51"/></clipPath></defs>
+<g clip-path="url(#cursorArea)"><g class="mask">
+<rect x="525" y="4" width="386" height="43" fill="#202123"/>
+<rect class="cursor" x="528" y="17" width="5" height="17" fill="#baca86"/>
+</g></g>
+<g transform="translate(16 0)"><rect x="753" y="10" width="108" height="31" rx="15.5" fill="#dcfc20"/>
+<text x="799.5" y="30.5" text-anchor="middle" style="font:520 14.5px -apple-system,'PingFang SC',Arial,sans-serif;fill:#161810">个人网站</text>
+<path class="arrow" d="M834 30l8.8 -8.8m-8.8 0h8.8v8.8" stroke="#161810" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g></svg>
