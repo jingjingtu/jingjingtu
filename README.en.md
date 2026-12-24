@@ -34,7 +34,7 @@ I reran the 48 synthetic cases used to tune the rules. Of the 32 cases where sch
 
 **What can AI infer from a screenshot?** In my [UI review assistant example](https://github.com/jingjingtu/ai-product-playbook#我怎么把设计判断写进-prd), the model can point out that two buttons look alike in size and color. A claim that people often click the wrong one needs evidence from usage data or user feedback.
 
-Ten years into my career, I still draw on a habit from interaction design. Once someone gets an answer, I watch whether they can take the next step.
+Ten years into my career, I still draw on a habit from UX design. Once someone gets an answer, I watch whether they can take the next step.
 
 Outside work, I explain AI through stories in OneFable and build everyday tools like Fresh Knows and Pinchy.
 
