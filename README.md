@@ -73,6 +73,10 @@
 
 [原文 01](https://mp.weixin.qq.com/s/J6F2cQLO-w9QatHnz3yqFg) · [原文 02](https://mp.weixin.qq.com/s/5TkSi4nlVU7U5kUh6uTc4A) · [原文 03](https://mp.weixin.qq.com/s/1W5gMQXO0t_SK6zzzUDwRg) · [原文 04](https://mp.weixin.qq.com/s/Sy3KoW8l3dlpAKUYIlU9xQ)
 
+#### 播客
+
+《AI 产品经理手记》— 从产品经理角度聊 Agent 落地、AI 评测与产品判断，每周更新。网易云音乐搜索节目名收听。
+
 ---
 
 ### 代表项目与在线入口
